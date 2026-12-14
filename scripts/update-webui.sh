@@ -92,7 +92,7 @@ checkout_latest_release() {
   local latest_tag=
   local tag
 
-  cmd git -C "$omp_dir" fetch --tags --prune origin
+  cmd git -C "$omp_dir" fetch --tags --force --prune origin
   while IFS= read -r tag; do
     if [[ $tag =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
       latest_tag=$tag
