@@ -1,5 +1,5 @@
 diff --git a/packages/collab-web/index.html b/packages/collab-web/index.html
-index 10fac53c88b7baf5fb4aee77fa3dc133333bc8f3..65bf74339652f7ef3bc94defacd642ee0f3b628b 100644
+index cfac63528f567a57d626cf18b6652618973943bf..205b3b792874bf2cf3742b14937e12012cd4a348 100644
 --- a/packages/collab-web/index.html
 +++ b/packages/collab-web/index.html
 @@ -13,7 +13,6 @@
@@ -37,7 +37,7 @@ index 10fac53c88b7baf5fb4aee77fa3dc133333bc8f3..65bf74339652f7ef3bc94defacd642ee
  		/>
 -		<meta name="twitter:image" content="https://my.omp.sh/og-image.png" />
 +		<meta name="twitter:image" content="/og-image.png" />
- 		<meta name="twitter:image:alt" content="omp collab — your agent, live in any browser" />
+ 		<meta name="twitter:image:alt" content="omp — a coding agent with the IDE wired in" />
  
 -		<!-- Structured data: WebApplication -->
 -		<script type="application/ld+json">
